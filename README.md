@@ -2,19 +2,27 @@
 
 **Learning, AI & Pathway Systems Lab · Vanderbilt University**
 
-## [Visit the LAPS Vanderbilt website](https://tonci213.github.io/LAPSVanderbilt/)
-
-![LAPS Lab homepage with the question “What Helps Students Keep Learning?” over an aerial view of Vanderbilt](media/homepage-preview.webp)
-
-[**Download the offline HTML**](./LAPS-Lab.html)
-
-This repository includes the finished website and its editable source files. GitHub Pages publishes the original `index.html` from the root of `main`; that published HTML is unchanged. The original repository and its earlier commit history remain private.
-
-A portable copy of the Learning, AI & Pathway Systems Lab website, prepared December 11, 2026. It includes Home, Research, People, News, and Contact. The People page includes Conrad Borchers, Xiaoshan Huang, Jasmine Zhang, Tonci Yason Rafael, Zuzanna Szul, and Harshita Ahuja.
-
 ## Preview
 
-Run this command from the repository root, then visit <http://localhost:8000>.
+### [Open the LAPS Vanderbilt HTML website](https://tonci213.github.io/LAPSVanderbilt/)
+
+[![Preview of the LAPS Vanderbilt website — click to open the live HTML](media/homepage-preview.webp)](https://tonci213.github.io/LAPSVanderbilt/)
+
+Click the image or the link above to explore Home, Research, People, News, and Contact.
+
+[**Download the offline HTML**](https://github.com/Tonci213/LAPSVanderbilt/raw/refs/heads/main/LAPS-Lab.html)
+
+## Project files
+
+This repository includes the finished website and its editable source files. GitHub Pages publishes the original `index.html` from the root of `main`. The original repository and its earlier commit history remain private.
+
+A portable copy of the Learning, AI & Pathway Systems Lab website, prepared December 11, 2026. The People page includes Conrad Borchers, Xiaoshan Huang, Jasmine Zhang, Tonci Yason Rafael, Zuzanna Szul, and Harshita Ahuja.
+
+## Local preview
+
+To preview the finished HTML locally, open `LAPS-Lab.html` in your browser.
+
+To preview the editable `docs/` version, run this command from the repository root, then visit <http://localhost:8000>.
 
 ```sh
 python3 -m http.server 8000 --directory docs
