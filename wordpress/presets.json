@@ -1,0 +1,448 @@
+{
+  "colors": [
+    {
+      "slug": "base",
+      "name": "White",
+      "color": "#ffffff"
+    },
+    {
+      "slug": "contrast",
+      "name": "Ink",
+      "color": "#052c3e"
+    },
+    {
+      "slug": "primary",
+      "name": "Lime",
+      "color": "#ffd544"
+    },
+    {
+      "slug": "secondary",
+      "name": "Deep Teal",
+      "color": "#0e6264"
+    },
+    {
+      "slug": "accent-1",
+      "name": "Muted",
+      "color": "#4d6570"
+    },
+    {
+      "slug": "accent-5",
+      "name": "Deep Teal (#096B7E)",
+      "color": "#096b7e"
+    },
+    {
+      "slug": "accent-10",
+      "name": "Rich Teal",
+      "color": "#52737d"
+    },
+    {
+      "slug": "accent-11",
+      "name": "Light Gray",
+      "color": "#c8d3c6"
+    },
+    {
+      "slug": "accent-12",
+      "name": "Cyan",
+      "color": "#4bc1c3"
+    },
+    {
+      "slug": "accent-13",
+      "name": "Pale Gray",
+      "color": "#e1f2f0"
+    },
+    {
+      "slug": "accent-14",
+      "name": "Dusky Green",
+      "color": "#456452"
+    },
+    {
+      "slug": "accent-17",
+      "name": "Dusky Gray",
+      "color": "#60705f"
+    },
+    {
+      "slug": "accent-19",
+      "name": "Rich Teal (#1598A2)",
+      "color": "#1598a2"
+    },
+    {
+      "slug": "accent-21",
+      "name": "Pale Teal",
+      "color": "#c3d9dc"
+    },
+    {
+      "slug": "accent-23",
+      "name": "Mid Green",
+      "color": "#6a8462"
+    },
+    {
+      "slug": "accent-24",
+      "name": "Rich Teal (#648E99)",
+      "color": "#648e99"
+    },
+    {
+      "slug": "accent-25",
+      "name": "Soft Teal",
+      "color": "#8fadb1"
+    },
+    {
+      "slug": "accent-26",
+      "name": "Soft Green",
+      "color": "#a3b29c"
+    },
+    {
+      "slug": "accent-27",
+      "name": "Pale Vivid Sand",
+      "color": "#fff4cd"
+    },
+    {
+      "slug": "accent-28",
+      "name": "Rich Teal (#39A4B5)",
+      "color": "#39a4b5"
+    },
+    {
+      "slug": "accent-30",
+      "name": "Line",
+      "color": "#d9e3e6"
+    },
+    {
+      "slug": "accent-35",
+      "name": "Rich Teal (#28A6C8)",
+      "color": "#28a6c8"
+    },
+    {
+      "slug": "accent-36",
+      "name": "Pale Muted Sand",
+      "color": "#f5f0db"
+    },
+    {
+      "slug": "accent-39",
+      "name": "Soft Teal (#8ED5D3)",
+      "color": "#8ed5d3"
+    },
+    {
+      "slug": "accent-41",
+      "name": "Deep Teal (#0A6470)",
+      "color": "#0a6470"
+    },
+    {
+      "slug": "accent-42",
+      "name": "Rich Teal (#52B1B5)",
+      "color": "#52b1b5"
+    },
+    {
+      "slug": "accent-43",
+      "name": "Light Green",
+      "color": "#d2e59e"
+    },
+    {
+      "slug": "accent-44",
+      "name": "Deep Teal (#164C57)",
+      "color": "#164c57"
+    },
+    {
+      "slug": "accent-45",
+      "name": "Pale Green",
+      "color": "#dce8bd"
+    },
+    {
+      "slug": "alpha-adcmeamh",
+      "name": "Translucent Deep Teal 78%",
+      "color": "#032c40c7"
+    },
+    {
+      "slug": "alpha-ppnfeehh",
+      "name": "Translucent Soft Sand 47%",
+      "color": "#ffd54477"
+    },
+    {
+      "slug": "base-alpha-80",
+      "name": "Translucent White 80%",
+      "color": "color-mix(in srgb, var(--wp--preset--color--base) 80%, transparent)"
+    },
+    {
+      "slug": "accent-1-shade-ejgfhc",
+      "name": "Rich Teal Shade",
+      "color": "rgb(from var(--wp--preset--color--accent-1) calc(r - 4) g calc(b + 2))"
+    },
+    {
+      "slug": "accent-1-shade-fcgohi",
+      "name": "Rich Teal Shade (RGB(FROM VAR(--WP--PRESET--COLOR--ACCENT-1) CALC(R + 5) CALC(G + 9) CALC(B + 8)))",
+      "color": "rgb(from var(--wp--preset--color--accent-1) calc(r + 5) calc(g + 9) calc(b + 8))"
+    },
+    {
+      "slug": "accent-1-shade-fdgphj",
+      "name": "Rich Teal Shade (RGB(FROM VAR(--WP--PRESET--COLOR--ACCENT-1) CALC(R + 6) CALC(G + 10) CALC(B + 9)))",
+      "color": "rgb(from var(--wp--preset--color--accent-1) calc(r + 6) calc(g + 10) calc(b + 9))"
+    },
+    {
+      "slug": "accent-14-shade-elgcfd",
+      "name": "Rich Green Shade",
+      "color": "rgb(from var(--wp--preset--color--accent-14) calc(r + 6) calc(g - 2) calc(b + 1))"
+    },
+    {
+      "slug": "base-shade-oopgpi",
+      "name": "White Shade",
+      "color": "rgb(from var(--wp--preset--color--base) calc(r - 17) calc(g - 9) calc(b - 7))"
+    },
+    {
+      "slug": "base-shade-oopipj",
+      "name": "White Shade (RGB(FROM VAR(--WP--PRESET--COLOR--BASE) CALC(R - 17) CALC(G - 7) CALC(B - 6)))",
+      "color": "rgb(from var(--wp--preset--color--base) calc(r - 17) calc(g - 7) calc(b - 6))"
+    },
+    {
+      "slug": "base-shade-pdphpi",
+      "name": "White Shade (RGB(FROM VAR(--WP--PRESET--COLOR--BASE) CALC(R - 12) CALC(G - 8) CALC(B - 7)))",
+      "color": "rgb(from var(--wp--preset--color--base) calc(r - 12) calc(g - 8) calc(b - 7))"
+    },
+    {
+      "slug": "contrast-shade-adcmea",
+      "name": "Deep Teal Shade",
+      "color": "rgb(from var(--wp--preset--color--contrast) calc(r - 2) g calc(b + 2))"
+    }
+  ],
+  "default_colors": [
+    {
+      "name": "Black",
+      "slug": "black",
+      "color": "#000000"
+    },
+    {
+      "name": "Cyan bluish gray",
+      "slug": "cyan-bluish-gray",
+      "color": "#abb8c3"
+    },
+    {
+      "name": "White",
+      "slug": "white",
+      "color": "#ffffff"
+    },
+    {
+      "name": "Pale pink",
+      "slug": "pale-pink",
+      "color": "#f78da7"
+    },
+    {
+      "name": "Vivid red",
+      "slug": "vivid-red",
+      "color": "#cf2e2e"
+    },
+    {
+      "name": "Luminous vivid orange",
+      "slug": "luminous-vivid-orange",
+      "color": "#ff6900"
+    },
+    {
+      "name": "Luminous vivid amber",
+      "slug": "luminous-vivid-amber",
+      "color": "#fcb900"
+    },
+    {
+      "name": "Light green cyan",
+      "slug": "light-green-cyan",
+      "color": "#7bdcb5"
+    },
+    {
+      "name": "Vivid green cyan",
+      "slug": "vivid-green-cyan",
+      "color": "#00d084"
+    },
+    {
+      "name": "Pale cyan blue",
+      "slug": "pale-cyan-blue",
+      "color": "#8ed1fc"
+    },
+    {
+      "name": "Vivid cyan blue",
+      "slug": "vivid-cyan-blue",
+      "color": "#0693e3"
+    },
+    {
+      "name": "Vivid purple",
+      "slug": "vivid-purple",
+      "color": "#9b51e0"
+    }
+  ],
+  "font_sizes": [
+    {
+      "slug": "xxxx-small",
+      "name": "XXXX Small",
+      "size": "13px"
+    },
+    {
+      "slug": "xxx-small",
+      "name": "XXX Small",
+      "size": "14px"
+    },
+    {
+      "slug": "xx-small",
+      "name": "XX Small",
+      "size": "15px"
+    },
+    {
+      "slug": "x-small",
+      "name": "X Small",
+      "size": "16px"
+    },
+    {
+      "slug": "small",
+      "name": "Small",
+      "size": "17px"
+    },
+    {
+      "slug": "medium",
+      "name": "Medium",
+      "size": "18px"
+    },
+    {
+      "slug": "large",
+      "name": "Large",
+      "size": "25.6px"
+    },
+    {
+      "slug": "x-large",
+      "name": "X Large",
+      "size": "44.8px"
+    },
+    {
+      "slug": "heading-22-4",
+      "name": "Lead Text (22.4px)",
+      "size": "22.4px"
+    },
+    {
+      "slug": "heading-24",
+      "name": "Lead Text (24px)",
+      "size": "24px"
+    },
+    {
+      "slug": "heading-24-8",
+      "name": "Lead Text (24.8px)",
+      "size": "24.8px"
+    },
+    {
+      "slug": "heading-26-4",
+      "name": "Subheading (26.4px)",
+      "size": "26.4px"
+    },
+    {
+      "slug": "heading-30-4",
+      "name": "Subheading (30.4px)",
+      "size": "30.4px"
+    },
+    {
+      "slug": "heading-32",
+      "name": "Subheading (32px)",
+      "size": "32px"
+    },
+    {
+      "slug": "heading-38-4",
+      "name": "Title (38.4px)",
+      "size": "38.4px"
+    },
+    {
+      "slug": "heading-40",
+      "name": "Title (40px)",
+      "size": "40px"
+    },
+    {
+      "slug": "size-27-2",
+      "name": "Subheading (27.2px)",
+      "size": "1.7rem"
+    }
+  ],
+  "font_families": [
+    {
+      "slug": "body",
+      "name": "Poppins",
+      "fontFamily": "'Poppins',Arial,sans-serif",
+      "fontFace": [
+        {
+          "src": "file:./assets/website/media/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "fontStyle": "normal",
+          "fontWeight": "400",
+          "fontDisplay": "swap",
+          "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        },
+        {
+          "src": "file:./assets/website/media/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+          "fontStyle": "normal",
+          "fontWeight": "500",
+          "fontDisplay": "swap",
+          "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        },
+        {
+          "src": "file:./assets/website/media/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+          "fontStyle": "normal",
+          "fontWeight": "600",
+          "fontDisplay": "swap",
+          "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        },
+        {
+          "src": "file:./assets/website/media/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+          "fontStyle": "normal",
+          "fontWeight": "700",
+          "fontDisplay": "swap",
+          "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        }
+      ]
+    },
+    {
+      "slug": "georgia",
+      "name": "Georgia",
+      "fontFamily": "Georgia,serif"
+    }
+  ],
+  "spacing": [
+    {
+      "slug": "20",
+      "name": "Tight (4px)",
+      "size": "4px"
+    },
+    {
+      "slug": "30",
+      "name": "Compact (11px)",
+      "size": "11px"
+    },
+    {
+      "slug": "40",
+      "name": "Compact (12px)",
+      "size": "12px"
+    },
+    {
+      "slug": "50",
+      "name": "Comfortable (18px)",
+      "size": "18px"
+    },
+    {
+      "slug": "60",
+      "name": "Comfortable (20px)",
+      "size": "20px"
+    },
+    {
+      "slug": "70",
+      "name": "Comfortable (21px)",
+      "size": "21px"
+    },
+    {
+      "slug": "80",
+      "name": "Comfortable (22px)",
+      "size": "22px"
+    },
+    {
+      "slug": "90",
+      "name": "Roomy (24px)",
+      "size": "24px"
+    },
+    {
+      "slug": "100",
+      "name": "Roomy (28px)",
+      "size": "28px"
+    },
+    {
+      "slug": "110",
+      "name": "Roomy (30px)",
+      "size": "30px"
+    }
+  ],
+  "content_width": "1000px"
+}
