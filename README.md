@@ -18,14 +18,6 @@ This repository includes the finished website and its editable source files. Git
 
 A portable copy of the Learning, AI & Pathway Systems Lab website, prepared December 11, 2026. The People page includes Conrad Borchers, Xiaoshan Huang, Jasmine Zhang, Tonci Yason Rafael, Zuzanna Szul, and Harshita Ahuja.
 
-## Local preview
-
-To preview the finished HTML locally, open `LAPS-Lab.html` in your browser.
-
-To preview the editable `docs/` version, run this command from the repository root, then visit <http://localhost:8000>.
-
-```sh
-python3 -m http.server 8000 --directory docs
 ```
 
 The checked-in `docs/` directory is ready to serve as a static website. The links work when the site is mounted under a repository subdirectory. Deployment and custom domain configuration are separate from this repository.
